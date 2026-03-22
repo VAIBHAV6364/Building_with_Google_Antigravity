@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Cloud Tech Conference</title>
+    <!-- Use Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="description" content="1-Day Google Cloud Tech Conference Schedule and Information">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Google Cloud Tech Conference</h1>
+            <p class="subtitle">1-Day Deep Dive into the Future of Cloud</p>
+            <div class="event-details">
+                <span id="current-date"></span> &nbsp;|&nbsp; <span>Googleplex, Mountain View, CA</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search by talk title, speaker name, or category...">
+            </div>
+        </section>
+
+        <section class="schedule-section">
+            <h2>Event Schedule (<span id="talk-count">0</span> items)</h2>
+            <div id="schedule-container" class="schedule-container">
+                <!-- Javascript will inject schedule cards here -->
+            </div>
+        </section>
+    </main>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
